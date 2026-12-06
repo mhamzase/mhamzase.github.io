@@ -358,6 +358,38 @@ const siteData = {
      "platform" = SaaS and platforms, "website" = websites */
   portfolio: [
     {
+      name: "Feed World NGO: Donation Website",
+      shortName: "Feed World NGO",
+      category: "website",
+      categoryLabel: "NGO Website",
+      hue: 145,
+      role: "Lead Developer",
+      description:
+        "A live donation website for an NGO, with one-time and monthly donations through Stripe, donation campaigns, and a complete admin panel to run it all.",
+      features: [
+        "One-time and monthly recurring donations with Stripe",
+        "Donation campaigns with progress tracking and per-campaign videos",
+        "Admin panel: donations, subscriptions, reports with CSV and PDF export",
+        "Automatic daily backups and fully responsive design",
+      ],
+      technologies: ["Laravel", "PHP", "MySQL", "Stripe", "Tailwind CSS"],
+      url: "https://feed-world.com",
+      urlText: "feed-world.com",
+      image: "images/projects/feed-world.webp",
+      caseStudy: {
+        problem:
+          "The NGO collected donations informally and tracked them by hand. There was no single place for campaigns, no recurring giving, and no clean record of who donated what, which made reporting to donors slow and error prone.",
+        built: [
+          "A one-page donation website with campaigns, each with its own goal, progress, and video",
+          "One-time and monthly donations through Stripe, with an option for donors to cover the processing fee",
+          "A full admin panel: donations, subscriptions, donors, campaigns, and reports with CSV and PDF export",
+          "Branded emails for receipts, refunds, and subscription events, plus in-app automatic daily backups",
+        ],
+        outcome:
+          "The website is live at feed-world.com and the NGO runs its donations through it. The client accepted the delivery, released the full payment, and left a 5-star review on Freelancer.com.",
+      },
+    },
+    {
       name: "AK Tailor App: Tailor Shop Management SaaS",
       shortName: "AK Tailor App",
       category: "platform",
